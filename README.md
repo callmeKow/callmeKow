@@ -64,7 +64,8 @@ Hi, I'm Kowie!
   </tr>
   <tr>
     <td>
-<img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/alert-triangle.svg" width="20" height="20" alt="Risk and Impact Assessment"/>      &nbsp; Risk & Impact Assessment
+<img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/alert-triangle.svg" width="20" height="20" alt="Risk and Impact Assessment"/>    
+		&nbsp; Risk & Impact Assessment
     </td>
     <td>
       <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/refresh-cw.svg" width="20" height="20" alt="Agile Scrum"/>
