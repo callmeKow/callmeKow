@@ -21,21 +21,31 @@ Hi, I'm Kowie!
 <hr>
 
 <h3 id="-programming-languages">📊 Business Analysis & Product Skills</h3>
-<p><table>
+<table>
   <tr>
     <td>
-      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/clipboard-list.svg" width="20" height="20" alt="Requirements"/>
-    &nbsp; Requirements Analysis
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/clipboard-list.svg" width="20" height="20" alt="Requirements Analysis"/>
+      &nbsp; Requirements Analysis
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/file-text.svg" width="20" height="20" alt="User Stories"/>
-      &nbsp; User Stories
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/file-text.svg" width="20" height="20" alt="Requirements Documentation"/>
+      &nbsp; Requirements Documentation
     </td>
   </tr>
   <tr>
     <td>
-      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/list-check.svg" width="20" height="20" alt="Acceptance Criteria"/>
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/book-text.svg" width="20" height="20" alt="User Stories"/>
+      &nbsp; User Stories
+    </td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/list-checks.svg" width="20" height="20" alt="Acceptance Criteria"/>
       &nbsp; Acceptance Criteria
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/scale.svg" width="20" height="20" alt="Business Rules"/>
+      &nbsp; Business Rules
     </td>
     <td>
       <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/kanban.svg" width="20" height="20" alt="Backlog Management"/>
@@ -48,21 +58,32 @@ Hi, I'm Kowie!
       &nbsp; Stakeholder Management
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/chart-bar.svg" width="20" height="20" alt="Gap Analysis"/>
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/search.svg" width="20" height="20" alt="Gap Analysis"/>
       &nbsp; Gap Analysis
     </td>
   </tr>
   <tr>
     <td>
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/shield-alert.svg" width="20" height="20" alt="Risk and Impact Assessment"/>
+      &nbsp; Risk & Impact Assessment
+    </td>
+    <td>
       <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/refresh-cw.svg" width="20" height="20" alt="Agile Scrum"/>
       &nbsp; Agile / Scrum
     </td>
+  </tr>
+  <tr>
     <td>
       <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/workflow.svg" width="20" height="20" alt="UML BPMN"/>
       &nbsp; UML / BPMN
     </td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/route.svg" width="20" height="20" alt="Process Mapping"/>
+      &nbsp; Process Mapping
+    </td>
   </tr>
 </table>
+
 
 </p>
 <h3 id="-programming-languages">👨‍💻 Programming Languages</h3>
