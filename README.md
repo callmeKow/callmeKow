@@ -21,7 +21,48 @@ Hi, I'm Kowie!
 <hr>
 
 <h3 id="-programming-languages">📊 Business Analysis & Product Skills</h3>
-<p><a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42" /></a>
+<p><table>
+  <tr>
+    <td>
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/clipboard-list.svg" width="20" height="20" alt="Requirements"/>
+    &nbsp; Requirements Analysis
+    </td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/file-text.svg" width="20" height="20" alt="User Stories"/>
+      &nbsp; User Stories
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/list-check.svg" width="20" height="20" alt="Acceptance Criteria"/>
+      &nbsp; Acceptance Criteria
+    </td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/kanban.svg" width="20" height="20" alt="Backlog Management"/>
+      &nbsp; Backlog Management
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/users.svg" width="20" height="20" alt="Stakeholder Management"/>
+      &nbsp; Stakeholder Management
+    </td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/chart-bar.svg" width="20" height="20" alt="Gap Analysis"/>
+      &nbsp; Gap Analysis
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/refresh-cw.svg" width="20" height="20" alt="Agile Scrum"/>
+      &nbsp; Agile / Scrum
+    </td>
+    <td>
+      <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/workflow.svg" width="20" height="20" alt="UML BPMN"/>
+      &nbsp; UML / BPMN
+    </td>
+  </tr>
+</table>
 
 </p>
 <h3 id="-programming-languages">👨‍💻 Programming Languages</h3>
