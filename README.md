@@ -15,11 +15,15 @@ Hi, I'm Kowie!
 <pre>💻 I am a self taught Front End Developer and side-passionate with Bussiness Analyst.
 📚 I have a Graduate in Computer Science from the University FPT at Viet Nam.
 📝 I have a strong interest in Business and Technology.
-🌟 Most used in project: Reactjs, JavaScript, React Native, HTML, CSS.
+🌟 Technical background in Front-end Development, Microservices and BFF Architecture.
+🤖 Interested in AI-driven productivity and continuous improvement.
 </pre>
 <hr>
 
+<h3 id="-programming-languages">📊 Business Analysis & Product Skills</h3>
+<p><a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42" /></a>
 
+</p>
 <h3 id="-programming-languages">👨‍💻 Programming Languages</h3>
 <p><a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42" /></a>
 
